@@ -1,0 +1,6 @@
+edition = "2024"
+max_width = 80
+group_imports = "One"
+imports_granularity = "Crate"
+wrap_comments = true
+comment_width = 80
