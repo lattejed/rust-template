@@ -6,7 +6,6 @@ description = ""
 authors = []
 documentation = ""
 resolver = "2"
-autobins = false
 
 [dependencies]
 
